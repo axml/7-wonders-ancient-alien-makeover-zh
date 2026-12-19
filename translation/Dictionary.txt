@@ -1,0 +1,1961 @@
+﻿[-----------------------------------------------Wonders-------------------------------------------]
+
+
+[----------------------------------------------Structures-----------------------------------------]
+
+
+[---------------------------------------------Achievements----------------------------------------]
+
+
+[---------------------------------------------ExtraBonuses----------------------------------------]
+
+
+[Achievement_4Stars]
+星 光 之 夜
+
+[Achievement_4Stars_Description]
+以 4 星 级 评 价 完 成 一 座 奇 迹。
+
+[Achievement_4Stars_Description2]
+已 以 4 星 级 评 价 完 成 一 座 奇 迹。
+
+[Achievement_7Levels]
+七 关 大 师
+
+[Achievement_7Levels_Description]
+恰 好 用 7 关 完 成 一 座 奇 迹。
+
+[Achievement_7Levels_Description2]
+已 恰 好 用 7 关 完 成 一 座 奇 迹。
+
+[Achievement_All4Stars]
+超 级 巨 星
+
+[Achievement_All4Stars_Description]
+以 4 星 级 评 价 完 成 所 有 奇 迹。
+
+[Achievement_All4Stars_Description2]
+已 以 4 星 级 评 价 完 成 所 有 奇 迹。
+
+[Achievement_AllColorCells]
+宇 宙 漩 涡
+
+[Achievement_AllColorCells_Description]
+解 锁 所 有 奖 励 小 游 戏。
+
+[Achievement_AllColorCells_Description2]
+已 解 锁 所 有 奖 励 小 游 戏。
+
+[Achievement_AllMinLevels]
+极 简 主 义 者
+
+[Achievement_AllMinLevels_Description]
+以 最 少 所 需 关 卡 数 完 成 4 座 奇 迹。
+
+[Achievement_AllMinLevels_Description2]
+已 以 最 少 所 需 关 卡 数 完 成 4 座 奇 迹。
+
+[Achievement_AllStructures]
+尽 享 生 活
+
+[Achievement_AllStructures_Description]
+为 你 的 村 庄 解 锁 所 有 建 筑。
+
+[Achievement_AllStructures_Description2]
+已 为 你 的 村 庄 解 锁 所 有 建 筑。
+
+[Achievement_AllWonders]
+奇 迹 大 满 贯
+
+[Achievement_AllWondersTime]
+时 间 守 护 者
+
+[Achievement_AllWondersTime_Description]
+在 任 意 限 时 难 度 模 式 下 完 成 所 有 奇 迹。
+
+[Achievement_AllWondersTime_Description2]
+已 在 任 意 限 时 难 度 模 式 下 完 成 所 有 奇 迹。
+
+[Achievement_AllWonders_Description]
+完 成 所 有 奇 迹。
+
+[Achievement_AllWonders_Description2]
+已 完 成 所 有 奇 迹。
+
+[Achievement_BlastCrosses]
+十 字 爆 破
+
+[Achievement_BlastCrosses_Description]
+引 爆 300 个 十 字 奖 励。
+
+[Achievement_BlastCrosses_Description2]
+已 引 爆 300 个 十 字 奖 励。
+
+[Achievement_BlastLines]
+字 里 行 间
+
+[Achievement_BlastLines_Description]
+引 爆 500 个 直 线 奖 励。
+
+[Achievement_BlastLines_Description2]
+已 引 爆 500 个 直 线 奖 励。
+
+[Achievement_BlastWormholes]
+穿 越 虫 洞
+
+[Achievement_BlastWormholes_Description]
+引 爆 400 个 虫 洞 奖 励。
+
+[Achievement_BlastWormholes_Description2]
+已 引 爆 400 个 虫 洞 奖 励。
+
+[Achievement_BonusMatch]
+游 刃 有 余
+
+[Achievement_BonusMatch_Description]
+匹 配 时 间 奖 励。
+
+[Achievement_BonusMatch_Description2]
+已 匹 配 时 间 奖 励。
+
+[Achievement_Coins]
+财 源 滚 滚
+
+[Achievement_Coins_Description]
+在 游 戏 中 收 集 15 枚 金 币。
+
+[Achievement_Coins_Description2]
+已 在 游 戏 中 收 集 15 枚 金 币。
+
+[Achievement_Domino]
+钻 石 镐
+
+[Achievement_Domino_Description]
+完 成 钻 石 多 米 诺 矿 井 游 戏 中 的 所 有 关 卡。
+
+[Achievement_Domino_Description2]
+已 完 成 钻 石 多 米 诺 矿 井 游 戏 中 的 所 有 关 卡。
+
+[Achievement_ExtraBonuses]
+四 重 之 力
+
+[Achievement_ExtraBonuses_Description]
+获 得 4 个 额 外 道 具。
+
+[Achievement_ExtraBonuses_Description2]
+已 获 得 4 个 额 外 道 具。
+
+[Achievement_MakeCrosses]
+一 笔 勾 销
+
+[Achievement_MakeCrosses_Description]
+同 时 在 棋 盘 上 拥 有 5 个 十 字 奖 励。
+
+[Achievement_MakeCrosses_Description2]
+曾 同 时 在 棋 盘 上 拥 有 5 个 十 字 奖 励。
+
+[Achievement_MaxResources]
+精 打 细 算
+
+[Achievement_MaxResources_Description]
+在 单 关 中 收 集 最 大 数 量 的 资 源。
+
+[Achievement_MaxResources_Description2]
+已 在 单 关 中 收 集 最 大 数 量 的 资 源。
+
+[Achievement_NoExtra]
+返 璞 归 真
+
+[Achievement_NoExtra_Description]
+不 使 用 额 外 道 具 完 成 一 座 奇 迹。
+
+[Achievement_NoExtra_Description2]
+已 在 不 使 用 额 外 道 具 的 情 况 下 完 成 一 座 奇 迹。
+
+[Achievement_NoShuffle]
+顺 其 自 然
+
+[Achievement_NoShuffle_Description]
+不 使 用 重 排 完 成 一 座 奇 迹。
+
+[Achievement_NoShuffle_Description2]
+已 在 不 使 用 重 排 的 情 况 下 完 成 一 座 奇 迹。
+
+[Achievement_NoTimeOut]
+黄 金 时 钟
+
+[Achievement_NoTimeOut_Description]
+在 无 任 何 超 时 的 情 况 下 完 成 所 有 奇 迹。
+
+[Achievement_NoTimeOut_Description2]
+已 在 无 任 何 超 时 的 情 况 下 完 成 所 有 奇 迹。
+
+[Achievement_Portal]
+五 项 全 能
+
+[Achievement_Portal_Description]
+解 锁 5 个 奖 励 小 游 戏。
+
+[Achievement_Portal_Description2]
+已 解 锁 5 个 奖 励 小 游 戏。
+
+[Achievement_Redecorator]
+装 潢 大 师
+
+[Achievement_Redecorator_Description]
+将 任 意 建 筑 或 装 饰 移 动 到 其 他 位 置。
+
+[Achievement_Redecorator_Description2]
+已 将 任 意 建 筑 或 装 饰 移 动 到 其 他 位 置。
+
+[Achievement_ResearchLab]
+研 究 大 奖
+
+[Achievement_ResearchLab_Description]
+完 成 研 究 实 验 室 游 戏 中 的 所 有 关 卡。
+
+[Achievement_ResearchLab_Description2]
+已 完 成 研 究 实 验 室 游 戏 中 的 所 有 关 卡。
+
+[Achievement_Structure]
+奠 定 基 石
+
+[Achievement_Structure_Description]
+在 你 的 村 庄 中 建 造 第 一 座 建 筑。
+
+[Achievement_Structure_Description2]
+已 在 你 的 村 庄 中 建 造 第 一 座 建 筑。
+
+[Achievement_Tree]
+护 林 卫 士
+
+[Achievement_Tree_Description]
+在 你 的 村 庄 中 种 植 5 棵 树。
+
+[Achievement_Tree_Description2]
+已 在 你 的 村 庄 中 种 植 5 棵 树。
+
+[Achievement_Wonder]
+良 好 开 端
+
+[Achievement_Wonder_Description]
+完 成 第 一 座 奇 迹。
+
+[Achievement_Wonder_Description2]
+已 完 成 第 一 座 奇 迹。
+
+[BCBEFOREANDAFTER_BEFORE_AND_AFTER]
+前 后 对 比
+
+[BCBIOS_AQUATICUS]
+阿 奎 提 库 斯
+
+[BCBIOS_AQUATICUS_IS_NICKNAMED_FROG_BECAUSE]
+阿 奎 提 库 斯 绰 号 “青 蛙”， 因 为 他 在 水 里 待 的 时 间 几 乎 和 在 岸 上 一 样 长。 他 是 利 用 水 源 进 行 装 饰 和 灌 溉 的 大 师。 他 的 许 多 项 目 都 是 与 梅 森 和 加 登 尼 亚 共 同 合 作 的， 因 此 阿 奎 提 库 斯 练 就 了 娴 熟 的 谈 判 技 巧。
+
+他 经 常 熬 夜 与 奇 迹 的 委 托 方 沟 通， 以 确 保 最 终 的 建 筑 拥 有 充 足 的 排 水 系 统、 港 口， 以 及 用 于 装 饰 或 宗 教 仪 式 的 喷 泉。
+
+在 休 息 日， 阿 奎 提 库 斯 热 衷 于 教 村 庄 里 的 孩 子 们 各 种 水 上 运 动 和 游 戏。 他 还 是 非 官 方 的 世 界 打 水 漂 纪 录 保 持 者。
+
+[BCBIOS_CARATUS]
+卡 拉 图 斯
+
+[BCBIOS_CARATUS_IS_A_FAVORITE_OF_THE_ALIENS]
+卡 拉 图 斯 深 受 外 星 人 喜 爱， 因 为 他 是 加 工 黄 金 的 专 家。 他 寻 找 黄 金 的 能 力 堪 称 传 奇 天 赋， 外 星 人 也 因 此 带 着 他 满 世 界 搜 寻 富 矿。
+
+他 因 精 湛 的 工 艺 赢 得 过 无 数 金 牌 和 奖 杯， 但 这 些 奖 品 从 来 没 机 会 进 展 示 柜—— 因 为 卡 拉 图 斯 全 都 在 他 的 特 制 熔 炉 里 把 它 们 融 化， 用 来 装 饰 各 种 奇 迹 了。
+
+[BCBIOS_GARDENIA]
+加 登 尼 亚
+
+[BCBIOS_GARDENIA_IS_THE_ORIGINAL_TREE_HUGGER]
+加 登 尼 亚 是 天 生 的 护 林 卫 士。 她 熟 悉 各 种 气 候 下 的 本 土 植 物 与 绿 植。 丰 富 的 地 形 知 识 让 加 登 尼 亚 拥 有 不 可 思 议 的 本 领， 总 能 精 准 找 到 适 合 移 植 的 植 被。 她 那 双 “巧 手” 能 让 任 何 播 种 任 务 都 硕 果 累 累。
+
+加 登 尼 亚 自 由 奔 放 的 灵 魂 和 迷 人 的 魅 力 使 她 成 为 村 庄 里 最 受 欢 迎 的 工 艺 大 师。 春 夜 的 篝 火 晚 会 是 大 家 的 最 爱， 届 时 她 会 用 动 听 的 民 谣 为 村 庄 增 添 光 彩。
+
+[BCBIOS_MASON]
+梅 森
+
+[BCBIOS_MASON_IS_A_MASTER_AT_CUTTING_AND]
+梅 森 是 切 割 和 堆 砌 砖 石 块 的 大 师。 还 在 蹒 跚 学 步 时， 他 就 会 调 制 砂 浆， 用 抹 子 把 自 己 的 字 母 积 木 砌 成 牢 不 可 破 的 石 堆。 从 技 校 毕 业 时， 梅 森 已 经 开 创 了 不 用 砂 浆 砌 筑 巨 石 的 先 河。
+
+求 知 若 渴 的 梅 森 很 快 掌 握 了 外 星 人 带 来 的 新 技 术。 他 欣 然 接 受 这 些 新 科 技， 得 以 搬 运 更 巨 大 的 石 材， 并 将 它 们 堆 砌 得 严 丝 合 缝， 连 一 片 指 甲 都 塞 不 进 去…… 至 于 他 是 怎 么 发 现 这 一 点 的， 那 可 是 一 段 血 泪 教 训。
+
+[BCBIOS_PLASMUS]
+普 拉 斯 姆 斯
+
+[BCBIOS_SUPER_GEEK_PLASMUS_BECAME_THE_ENVY]
+超 级 极 客 普 拉 斯 姆 斯 受 外 星 人 委 托 担 任 能 量 大 师 时， 成 了 全 村 庄 羡 慕 的 对 象。 由 于 外 星 人 的 计 划 需 要 为 地 球 上 所 有 的 奇 迹 充 能， 只 有 普 拉 斯 姆 斯 获 知 了 整 个 行 动 的 全 部 细 节。
+
+普 拉 斯 姆 斯 负 责 监 管 方 尖 碑 和 专 用 密 室 等 产 能 建 筑 的 建 造， 同 时 也 负 责 维 护 梅 森 使 用 的 所 有 外 星 科 技 工 具， 确 保 它 们 正 常 运 转。
+
+[BCSCREENSAVERS_INSTALL]
+安 装
+
+[BCSCREENSAVERS_OK]
+确 定
+
+[BCSCREENSAVERS_SCREEN_SAVERS]
+屏 幕 保 护
+
+[BCSCREENSAVERS_TO_SET_7_WONDERS_CONSTRUCTION_AS]
+要 将 “七 大 奇 迹 - 建 造” 设 为 屏 幕 保 护 程 序， 请 点 击 勾 选 按 钮， 然 后 在 显 示 属 性 窗 口 中 点 击 “确 定”。
+
+[BCSCREENSAVERS_TO_SET_7_WONDERS_PLANET_AS_YOUR]
+要 将 “七 大 奇 迹 - 星 球” 设 为 屏 幕 保 护 程 序， 请 点 击 勾 选 按 钮， 然 后 在 显 示 属 性 窗 口 中 点 击 “确 定”。
+
+[BCWALLPAPERS_1024X768]
+1024X768
+
+[BCWALLPAPERS_1366X768]
+1366X768
+
+[BCWALLPAPERS_1600X1200]
+1600X1200
+
+[BCWALLPAPERS_1600X900]
+1600X900
+
+[BCWALLPAPERS_COPY_SELECTED_WALLPAPER_TO_SAVED]
+是 否 将 所 选 壁 纸 复 制 到 已 保 存 的 相 册 中？
+
+[BCWALLPAPERS_DO_YOU_WANT_TO_SAVE_THIS_WALLPAPER]
+是 否 将 此 壁 纸 保 存 到 你 的 电 脑？
+
+[BCWALLPAPERS_SAVE]
+保 存
+
+[BCWALLPAPERS_TO_CHOOSE_A_WALLPAPER_SELECT_THE]
+要 选 择 壁 纸， 请 选 择 所 需 的 分 辨 率。
+
+[BCWALLPAPERS_WALLPAPERS]
+壁 纸
+
+[BCWALLPAPERS_WALLPAPER_SAVED]
+壁 纸 已 保 存。
+
+[BCWALLPAPERS_WALLPAPER_SAVED_TO_YOUR_DOCUMENTS]
+壁 纸 已 保 存 至 你 的 “文 档” 文 件 夹， 文 件 名 为 %s。 要 将 其 设 为 壁 纸， 请 打 开 图 片， 右 键 点 击 并 选 择 “设 置 为 桌 面 背 景”。
+
+[BCWALLPAPERS_WALPEPER_COPY_FAILED]
+壁 纸 复 制 失 败
+
+[BLUEPRINTGAME_ART_ACADEMY]
+艺 术 学 院
+
+[BLUEPRINTGAME_A_DREAM_COME_TRUE_FOR_THE_CHILDREN]
+孩 子 们 的 梦 想 成 真 了！ 他 们 在 摩 天 轮 上 假 装 自 己 是 飞 行 员。
+
+[BLUEPRINTGAME_COLLAPSE_CLUSTERS_OF_3_OR_MORE_SIMILAR]
+消 除 3 个 或 以 上 相 连 的 相 同 符 文 来 清 理 地 块。
+当 道 路 畅 通 时， 工 人 就 会 前 去 拾 取 蓝 图 碎 片。
+让 工 人 们 收 集 全 部 6 块 碎 片， 即 可 为 你 的 村 庄 解 锁 一 座 新 建 筑！
+
+[BLUEPRINTGAME_DIAMOND_MINE]
+钻 石 矿 井
+
+[BLUEPRINTGAME_GOLD_IS_SCARCE_THROUGHOUT_THE_GALAXY]
+黄 金 在 整 个 银 河 系 都 很 稀 缺， 制 造 电 子 设 备 和 维 持 健 康 大 气 环 境 都 需 要 它。 这 正 是 外 星 人 被 吸 引 到 这 里 的 原 因。
+
+[BLUEPRINTGAME_HERES_ANOTHER_MINI_GAME_FOR_YOU]
+为 你 准 备 了 又 一 款 小 游 戏！ 完 成 所 有 关 卡， 即 可 为 你 的 村 庄 解 锁 最 独 特 的 装 饰—— 钻 石 树！
+
+[BLUEPRINTGAME_HERE_THE_ALIENS_SHARE_THEIR_KNOWLEDGE]
+在 这 里， 外 星 人 与 人 类 分 享 知 识， 教 导 他 们 认 识 宇 宙 及 其 奥 秘。 这 里 唯 一 需 要 付 出 的 代 价 就 是 时 间。
+
+[BLUEPRINTGAME_KINDERGARTEN]
+幼 儿 园
+
+[BLUEPRINTGAME_LANDING_PAD]
+着 陆 坪
+
+[BLUEPRINTGAME_MARTIAN_SPROUTS_VENUS_ZUCCHINI_JUPITER]
+火 星 豆 芽、 金 星 西 葫 芦、 木 星 水 培 洋 葱 和 土 星 迷 你 南 瓜—— 全 都 生 长 在 这 座 花 园 里。 就 连 最 厉 害 的 外 星 植 物 学 家 也 阻 止 不 了 地 球 兔 子 来 这 里 享 用 一 顿 异 星 沙 拉。
+
+[BLUEPRINTGAME_NEW_BUILDING_UNLOCKED]
+新 建 筑 已 解 锁！
+
+[BLUEPRINTGAME_NEXT_WEEK_IS_THE_ART_EXHIBITION]
+下 周 将 举 办 宇 宙 最 著 名 艺 术 家 小 曾 比· 费 什 米 什 克 瓦 的 艺 术 展， 展 出 他 “圆 派” 时 期 的 作 品。 门 票 价 格 内 含 银 河 茶 点。
+
+[BLUEPRINTGAME_OBSERVATORY]
+天 文 台
+
+[BLUEPRINTGAME_OBSERVE_AND_YOU_WILL_SEE_THIS_TOWER]
+观 星 测 天， 尽 收 眼 底。 这 座 高 塔 负 责 计 算 外 星 访 客 的 抵 达 时 间， 以 便 村 庄 提 前 做 好 相 应 准 备。
+
+[BLUEPRINTGAME_OK]
+确 定
+
+[BLUEPRINTGAME_PAUSE]
+暂 停
+
+[BLUEPRINTGAME_SKIP]
+跳 过
+
+[BLUEPRINTGAME_SPA]
+水 疗 馆
+
+[BLUEPRINTGAME_TEMPLE_OF_THE_UNIVERSE]
+宇 宙 神 庙
+
+[BLUEPRINTGAME_THE_GARDEN_OF_SKIES]
+天 空 花 园
+
+[BLUEPRINTGAME_THE_GATES]
+星 际 之 门
+
+[BLUEPRINTGAME_THE_GOLD_TEMPLE]
+黄 金 神 庙
+
+[BLUEPRINTGAME_THE_RESIDENTS_OF_THIS_MULTI_LEVEL]
+这 座 多 层 泥 砖 公 寓 楼 的 居 民 与 家 人 们 过 着 幸 福 的 生 活。 外 星 人 会 给 他 们 带 来 集 中 供 暖 和 空 调 吗？ 或 许 还 会 带 来 适 合 他 们 快 节 奏 生 活 的 微 波 炉 呢。
+
+[BLUEPRINTGAME_THROUGH_THE_GATES_THE_HUMANS_AND]
+人 类 和 外 星 人 可 以 穿 过 星 际 之 门 在 宇 宙 中 穿 行。 只 有 在 整 个 奇 迹 系 统 完 工 并 产 生 足 够 维 持 星 门 运 转 的 能 量 后， 这 项 工 程 才 得 以 成 真。
+
+[BLUEPRINTGAME_WELL_DONE]
+干 得 好
+
+[BLUEPRINTGAME_WHILE_DIGGING_FOR_WATER_A_THERMAL]
+在 挖 掘 水 源 时， 人 们 发 现 了 一 处 温 泉！ 于 是 围 绕 它 建 起 了 一 座 水 疗 馆。 忙 碌 建 造 了 一 整 天 后， 按 摩 和 蒸 桑 拿 成 了 每 个 人 的 梦 想。
+
+[BLUEPRINTGAME_WORKERS_COMMUNITY]
+工 人 社 区
+
+[BLUEPRINTGAME_YOUVE_GOT_PERMISSION_TO_LAND_A_PAD]
+你 已 获 得 着 陆 许 可！ 对 于 任 何 与 地 外 文 明 接 触 的 种 族 来 说， 着 陆 坪 都 是 必 备 设 施。 外 星 人 在 结 束 漫 长 一 天 的 人 类 观 测 后， 就 会 把 飞 碟 降 落 在 这 里。
+
+[BOARD_BOARD_REACTION_X]
+棋 盘 反 应 x
+
+[BONUSCONTENT_BEFORE_AND_AFTER]
+前 后 对 比
+
+[BONUSCONTENT_BIOS]
+人 物 传 记
+
+[BONUSCONTENT_BONUS_CONTENT]
+奖 励 内 容
+
+[BONUSCONTENT_OK]
+确 定
+
+[BONUSCONTENT_SCREENSAVERS]
+屏 幕 保 护
+
+[BONUSCONTENT_WALLPAPERS]
+壁 纸
+
+[BOOKWINDOW_NEXT]
+下 一 页
+
+[BOOKWINDOW_OK]
+确 定
+
+[BOOKWINDOW_PREVIOUS]
+上 一 页
+
+[BORDER_DESCRIPTION]
+描 述
+
+[BORDER_NAME]
+名 称
+
+[BluePrintStructure_Academy]
+艺 术 学 院
+
+[BluePrintStructure_Community]
+工 人 社 区
+
+[BluePrintStructure_Garden]
+空 中 花 园
+
+[BluePrintStructure_Gates]
+宏 伟 之 门
+
+[BluePrintStructure_Gold]
+黄 金 神 庙
+
+[BluePrintStructure_Kinder]
+幼 儿 园
+
+[BluePrintStructure_Landing]
+降 落 坪
+
+[BluePrintStructure_Mine]
+钻 石 矿 场
+
+[BluePrintStructure_Observatory]
+天 文 台
+
+[BluePrintStructure_Spa]
+水 疗 馆
+
+[BluePrintStructure_Universe]
+宇 宙 神 庙
+
+[COLLECTMESSAGE_COLLECT_ALL_6_PIECES_OF_BLUEPRINT]
+收 集 全 部 6 块 蓝 图 碎 片， 即 可 为 你 的 村 庄 解 锁 新 建 筑
+
+[COLLECTMESSAGE_WELL_DONE]
+干 得 好
+
+[CONFIRMATIONBC_HUGE_AMOUNT_OF_DIFFERENT_TEXT_GOES]
+此 处 将 显 示 大 量 不 同 的 文 本
+
+[CONFIRMATIONBC_TITLE]
+标 题
+
+[CONFIRMATION_NO]
+否
+
+[CONFIRMATION_OK]
+确 定
+
+[CONFIRMATION_TEXT]
+文 本
+
+[CONFIRMATION_TITLE]
+标 题
+
+[CONFIRMATION_YES]
+是
+
+[CONGRATLUATION_CONGRATULATIONS]
+恭 喜！
+
+[CONGRATLUATION_OK]
+确 定
+
+[CONGRATLUATION_WORKERS_GUILD_7_COMPLETED_ALL_THE]
+第 7 工 人 公 会 完 美 建 成 了 所 有 奇 迹。
+
+正 如 承 诺 的 那 样， 外 星 人 为 地 球 注 入 了 超 级 能 量。 在 吉 萨 运 转 期 间， 人 类 文 明 步 入 了 技 术 奇 迹 的 繁 荣 时 代。
+
+UFO 的 造 访 达 到 了 顶 峰， 工 人 们 常 常 搭 便 车 前 往 各 处 奇 迹 和 母 舰 度 假。 在 一 片 欢 腾 之 中， 外 星 人 却 一 直 在 继 续 掠 夺 地 球 上 的 黄 金。
+
+大 功 告 成 后， 村 庄 举 行 了 一 场 盛 大 的 庆 典， 人 类 与 他 们 的 外 星 朋 友 依 依 惜 别。
+
+[CONSTANTS_ADVANCE_TOOL_TIP_TEXT]
+进 阶 提 示 文 本
+
+[CONSTANTS_BONUSES_CLEAR_BOTH_LAYERS]
+奖 励 可 同 时 消 除 两 层
+
+[CONSTANTS_DOUBLE_EXTRA_POWER_UPS]
+额 外 道 具 翻 倍
+
+[CONSTANTS_DOUBLE_EXTRA_POWER_UPS_ON_THE_NEXT]
+下 一 关 获 得 双 倍 额 外 道 具
+
+[CONSTANTS_ENERGY]
+能 量
+
+[CONSTANTS_GOLD]
+黄 金
+
+[CONSTANTS_INSANE_TOOL_TIP_TEXT]
+疯 狂 提 示 文 本
+
+[CONSTANTS_MATCH_ANY_COLOR_ON_A_BONUS_CELL]
+在 奖 励 格 上 匹 配 任 意 颜 色
+
+[CONSTANTS_NORMAL_TOOL_TIP_TEXT]
+普 通 提 示 文 本
+
+[CONSTANTS_PLANT]
+植 物
+
+[CONSTANTS_SHUFFLE_BAR_IS_FULL_AT_THE_BEGINNING]
+开 局 时 重 排 条 为 满 格
+
+[CONSTANTS_STONE]
+石 材
+
+[CONSTANTS_THE_SHUFFLE_IS_UNLIMITED]
+可 无 限 次 重 排
+
+[CONSTANTS_THE_SHUFFLE_IS_UNLIMITED_DURING]
+下 一 关 可 无 限 次 使 用 重 排
+
+[CONSTANTS_TIME_STANDS_STILL]
+时 间 静 止
+
+[CONSTANTS_TIME_STANDS_STILL_DURING_THE_NEXT]
+下 一 关 时 间 将 保 持 静 止
+
+[CONSTANTS_WATER]
+水 源
+
+[CONSTANTS_YOU_GET_1_EXTRA_RESOURCE]
+额 外 获 得 1 份 资 源
+
+[CONSTANTS_YOU_GET_3_COINS]
+获 得 3 枚 金 币
+
+[CONSTANTS_ZEN_TOOL_TIP_TEXT]
+禅 意 提 示 文 本
+
+[CONSTRUCTIONEDITOR_99_99]
+99/99
+
+[CONSTRUCTIONEDITOR_ENERGY]
+能 量
+
+[CONSTRUCTIONEDITOR_ENERGY_28]
+能 量 _28
+
+[CONSTRUCTIONEDITOR_GOLD]
+黄 金
+
+[CONSTRUCTIONEDITOR_LEVEL]
+关 卡
+
+[CONSTRUCTIONEDITOR_OUTLINE]
+轮 廓
+
+[CONSTRUCTIONEDITOR_PLANT]
+植 物
+
+[CONSTRUCTIONEDITOR_SILHOUETTE]
+剪 影
+
+[CONSTRUCTIONEDITOR_SOLID]
+实 体
+
+[CONSTRUCTIONEDITOR_STONE]
+石 材
+
+[CONSTRUCTIONEDITOR_WATER]
+水 源
+
+[CONSTRUCTION_100]
++100
+
+[CONSTRUCTION_99]
+99
+
+[CONSTRUCTION_BUILD_THE_WONDER_BY_CLICKING_OUTLINED]
+点 击 带 有 轮 廓 的 区 域 来 建 造 奇 迹。
+
+[CONSTRUCTION_BUILD_THE_WONDER_BY_CLICKING_OUTLINED_TABLET]
+轻 触 带 有 轮 廓 的 区 域 来 建 造 奇 迹。
+
+[CONSTRUCTION_EXIT_TO_VILLAGE]
+返 回 村 庄
+
+[CONSTRUCTION_OK]
+确 定
+
+[CONSTRUCTION_PUT_ALL]
+全 部 放 入
+
+[CREDITS_P_A_GAME_BY_JOHN_NEWCOMER_P_P_EXECUTIVE]
+<p>游 戏 主 创： John   Newcomer</p>
+ 
+
+<p>执 行 制 作 人</p>
+Mark   Cottam
+Ron   Dimant
+Mark   Taylor
+ 
+
+<p>游 戏 设 计 总 监</p>
+John   Newcomer
+
+[CREDITS_P_CREATIVE_DIRECTOR_P_KIRILL_KORNEEV]
+<p>创 意 总 监</p>
+Kirill   Korneev
+
+
+<p>美 术 与 动 画</p>
+Egor   Gostyshev
+Simeon   Gudozhnikov
+Alexandra   Petruk
+Mikhail   Polanskiy
+Konstantin   Pravosudov
+Mikhail   Toshpulatov
+Stepan   Yuryev
+
+[CREDITS_P_GAME_DESIGN_P_ALEXANDER_VEDENEEV]
+<p>游 戏 设 计</p>
+Alexander   Vedeneev
+Maciej   Borcz
+
+[CREDITS_P_MUSIC_AND_SOUND_FX_P_VASILY_LAVAMAN]
+<p>音 乐 与 音 效</p>
+Vasily "Lavaman" Shestovets
+
+
+[CREDITS_P_QA_SUPERVISORS_P_JOSHUA_SPIGENER]
+<p>质 量 保 证 主 管</p>
+Joshua   Spigener
+Stanislav   Yudin
+
+
+<p>质 量 保 证</p>
+Tony   Drake
+Arseniy   Saveliev
+
+[CREDITS_P_SPECIAL_THANKS_P_JAY_DINUCCI]
+<p>特 别 鸣 谢</p>
+Jay   Dinucci
+
+[CREDITS_P_STUDIO_MANAGER_P_ILYA_PLYUSNIN]
+<p>工 作 室 经 理</p>
+Ilya   Plyusnin
+
+
+<p>制 作 人</p>
+Konstantin   Zavoloka
+
+
+<p>联 合 制 作 人</p>
+David   Shepherd
+
+[CREDITS_P_TECHNICAL_DIRECTOR_P_MIKHAIL_ROZHKOV]
+<p>技 术 总 监</p>
+Mikhail   Rozhkov
+
+ 
+<p>首 席 程 序 员</p>
+Alexander   Tuzhik
+
+[DEFAULT_ALREADY_PURCHASED]
+已 购 买
+
+[DEFAULT_BONUS_CONTENT]
+奖 励 内 容
+
+[DEFAULT_BUY]
+购 买
+
+[DEFAULT_CLOSE]
+关 闭
+
+[DEFAULT_MORE]
+更 多
+
+[DEFAULT_MORE_GAMES]
+更 多 游 戏
+
+[DEFAULT_TEXT]
+文 本
+
+[DOMINOGAME_3]
+3
+
+[DOMINOGAME_DEAL]
+发 牌
+
+[DOMINOGAME_HOME]
+主 页
+
+[DOMINOGAME_RESET]
+重 置
+
+[DOMINOGAME_TAP_PIECES_TO_ROTATE_THEM_CLICK]
+点 击 板 块 即 可 旋 转， 按 住 拖 动 即 可 放 置。
+匹 配 相 同 符 号 或 背 景 颜 色 即 可 连 接 方 块。
+
+[DOMINOGAME_TAP_PIECES_TO_ROTATE_THEM_TOUCH]
+轻 触 板 块 即 可 旋 转， 按 住 滑 动 即 可 放 置。
+匹 配 相 同 符 号 或 背 景 颜 色 即 可 连 接 方 块。
+
+[DOMINOGAME_UNDO]
+撤 销
+
+[ExtraBonus_Beam]
+垂 直 光 束
+
+[ExtraBonus_Beam_Description]
+使 用 这 道 强 力 光 束，
+摧 毁 棋 盘 上 的
+整 整 一 列。
+
+[ExtraBonus_Color]
+同 色 湮 灭 器
+
+[ExtraBonus_Color_Description]
+将 此 道 具 拖 到
+任 意 颜 色 的 符 文 上，
+即 可 炸 毁 所 有
+相 同 颜 色 的 符 文。
+
+[ExtraBonus_Color_Description_Tablet]
+将 此 道 具 滑 到
+任 意 颜 色 的 符 文 上，
+即 可 炸 毁 所 有
+相 同 颜 色 的 符 文。
+
+[ExtraBonus_Eater]
+太 空 吞 噬 者
+
+[ExtraBonus_Eater_Description]
+将 这 只 生 物 放 在 任 意 格 子 上，
+它 会 吃 掉 部 分 符 文
+以 填 饱 肚 子。
+
+[ExtraBonus_Laser]
+激 光 切 割 器
+
+[ExtraBonus_Laser_Description]
+使 用 激 光 切 开
+棋 盘 上 的 符 文。
+
+[ExtraBonus_Nova]
+新 星 炸 弹
+
+[ExtraBonus_Nova_Description]
+将 其 拖 到 任 意 格 子 上，
+可 炸 毁 该 格 周 围
+3x3 的 区 域。
+
+[ExtraBonus_Nova_Description_Tablet]
+将 其 滑 到 任 意 格 子 上，
+可 炸 毁 该 格 周 围
+3x3 的 区 域。
+
+[ExtraBonus_Single]
+定 点 爆 破
+
+[ExtraBonus_Single_Description]
+用 它 炸 毁 棋 盘 上 的 任 意 一 格。
+它 还 能 为 你 解 锁
+任 意 有 色 格 子。
+
+[ExtraBonus_Teleport]
+空 间 传 送
+
+[ExtraBonus_Teleport_Description]
+使 用 此 道 具 交 换
+棋 盘 上 的 任 意 两 个 符 文。
+
+[ExtraBonus_Tesla]
+X 型 特 斯 拉
+
+[ExtraBonus_Tesla_Description]
+将 其 拖 到 任 意 格 子 上，
+它 会 从 该 格 发 出
+X 形 的 冲 击 波。
+
+[ExtraBonus_Tesla_Description_Tablet]
+将 其 滑 到 任 意 格 子 上，
+它 会 从 该 格 发 出
+X 形 的 冲 击 波。
+
+[GAMESCREEN_PAUSE]
+暂 停
+
+[GCMESSAGE_CHANGE_PROFILE]
+更 换 档 案
+
+[GCMESSAGE_CREATE_A_NEW_PROFILE]
+创 建 新 档 案
+
+[GCMESSAGE_LINK_TO_CURRENT_PROFILE]
+关 联 至 当 前 档 案
+
+[GCMESSAGE_THE_CURRENT_PROFILE_IS_ALREADY_LINKED]
+当 前 档 案 已 关 联 到 另 一 个 Game   Center 账 号， 但 你 仍 可 创 建 新 档 案 以 关 联 此 Game   Center 账 号， 或 切 换 到 其 他 档 案。
+
+你 的 Game   Center 昵 称 将 作 为 新 档 案 名 称。
+
+[GCMESSAGE_YOU_MAY_LINK_THIS_GAME_CENTER_ACCOUNT]
+你 可 以 将 此 Game   Center 账 号 关 联 到 当 前 档 案， 或 创 建 一 个 新 档 案。
+ 
+你 的 档 案 名 称 将 更 改 为 你 的 Game   Center 昵 称。
+
+对 当 前 档 案 的 更 改 将 永 久 生 效。
+
+[GETACHIVEMENT_CENTENNIAL]
+百 年 纪 念
+
+[GETACHIVEMENT_DIFFUSED]
+成 功 拆 弹
+
+[GETACHIVEMENT_EFFICIENCY_EXPERT]
+效 率 专 家
+
+[GETACHIVEMENT_EXCALIBUR]
+王 者 之 剑
+
+[GETACHIVEMENT_GAMER]
+游 戏 达 人
+
+[GETACHIVEMENT_HIGH_5]
+五 连 欢 呼
+
+[GETACHIVEMENT_HOARDER]
+资 源 囤 积 者
+
+[GETACHIVEMENT_INSANITY]
+疯 狂 大 师
+
+[GETACHIVEMENT_LA_DEE_DA]
+悠 然 自 得
+
+[GETACHIVEMENT_MATCH_MAKER]
+消 除 大 师
+
+[GETACHIVEMENT_MILLIONAIRE]
+百 万 富 翁
+
+[GETACHIVEMENT_MINEFIELD_WONDER]
+雷 区 奇 迹
+
+[GETACHIVEMENT_NEW_ACHIEVEMENT]
+新 成 就
+
+[GETACHIVEMENT_PERFECT_PLAYER]
+完 美 玩 家
+
+[GETACHIVEMENT_PIECE_OF_8]
+八 连 奇 才
+
+[GETACHIVEMENT_PLAY_IT_WHERE_IT_LIES]
+顺 势 而 为
+
+[GETACHIVEMENT_SPEED_DEMON]
+极 速 狂 魔
+
+[GETACHIVEMENT_STEALTH_MASTER]
+潜 行 大 师
+
+[GETACHIVEMENT_TIMETO_SPARE]
+游 刃 有 余
+
+[GETACHIVEMENT_ULTIMATE_GAMER]
+终 极 玩 家
+
+[GETACHIVEMENT_WARRIORS_REJOICE]
+勇 士 欢 呼
+
+[GETACHIVEMENT_WONDEROUS]
+奇 迹 缔 造 者
+
+[HELP_1]
+= 1
+
+[HELP_3]
+= 3
+
+[HELP_4_STARS_ARE_EARNED_FOR_COMPLETING]
+在 未 超 时 的 情 况 下 以 最 少 关 卡 数 完 成 奇 迹，
+并 解 锁 小 游 戏， 即 可 获 得 4 星 级 评 价。
+
+每 个 奇 迹 至 少 获 得 3 星 级 评 价， 即 可 解 锁 奖 励 奇 迹。
+
+[HELP_5]
+= 5
+
+[HELP_A_WORMHOLE_BONUS_IS_CREATED_BY_ACTIVATING]
+激 活 多 个 直 线 或 十 字 奖 励 即 可 生 成 虫 洞 奖 励。 将 其 与 任 意 相 邻 符 文 交 换， 即 可 随 机 清 除 15 个 符 文。
+
+[HELP_BLUEPRINT_MINI_GAME]
+蓝 图 小 游 戏
+
+[HELP_BUILDINGS_ARE_UNLOCKED_BY_UNLOCKING]
+通 过 解 锁 并 完 成 蓝 图 小 游 戏 关 卡， 即 可 解 锁 相 应 建 筑。
+
+[HELP_CLEAR_ALL_THE_SQUARE_TILES_FROM]
+通 过 交 换 符 文 形 成 3 个 或 更 多 相 同 符 文 的 匹 配， 清 除 棋 盘 上 所 有 的 方 形 底 板。
+
+[HELP_CLICK_A_RESOURCE_YOU_GATHERED_AND]
+点 击 高 亮 显 示 的 区 域， 使 用 你 收 集 的 资 源 建 造 奇 迹。
+
+[HELP_CLICK_THIS_BUTTON_TO_SHUFFLE_THE]
+点 击 此 按 钮 重 排 符 文。 每 次 消 除 匹 配 都 会 为 该 按 钮 充 能。
+
+[HELP_CLICK_THIS_BUTTON_TO_USE_ALL_RESOURCES]
+点 击 此 按 钮 自 动 使 用 所 有 资 源。
+
+[HELP_COLLAPSE_CLUSTERS_OF_THREE_OR_MORE]
+消 除 由 三 个 或 更 多 相 同 符 文 组 成 的 符 文 簇， 为 矿 工 清 出 道 路， 让 他 们 前 往 收 集 蓝 图 碎 片。
+收 集 全 部 6 块 蓝 图 碎 片， 即 可 为 村 庄 解 锁 一 座 新 建 筑。
+
+[HELP_CONSTRUCTION_SITE]
+建 造 场 地：
+
+[HELP_DIAMOND_MINE_MINI_GAME]
+钻 石 矿 脉 小 游 戏
+
+[HELP_EARN_COINS_BY_COMPLETING_WONDERS]
+以 高 评 分 完 成 奇 迹 即 可 赚 取 金 币：
+
+[HELP_FILL_IN_THE_LAYOUTS_WITH_DOMINOS]
+用 多 米 诺 骨 牌 填 满 棋 盘 布 局。 每 张 骨 牌 都 有 颜 色 和 形 状， 只 需 颜 色 或 形 状 相 同 即 可 匹 配 放 置。 使 用 “发 牌” 按 钮 可 重 新 洗 牌， 发 牌 次 数 有 限。 完 成 所 有 关 卡 即 可 解 锁 特 殊 装 饰。
+
+[HELP_MATCHING_4_RUNES_CREATES_A_LINE]
+匹 配 4 个 符 文 可 生 成 直 线 奖 励。 将 其 与 任 意 相 邻 符 文 交 换 即 可 消 除 整 行。
+
+[HELP_MATCH_5_OR_MORE_RUNES_TO_CREATE]
+匹 配 5 个 或 更 多 符 文 可 生 成 十 字 奖 励。 将 其 与 任 意 相 邻 符 文 交 换 即 可 消 除 整 行 与 整 列。
+
+[HELP_RESEARCH_LAB_MINI_GAME]
+研 究 所 小 游 戏
+
+[HELP_SELECT_BUILDINGS_IN_THE_INVENTORY]
+在 物 品 栏 中 选 择 建 筑 并 将 其 放 置 在 高 亮 位 置。
+要 移 除 建 筑， 可 在 画 面 中 选 中 它 并 点 击 叉 号 图 标。
+
+[HELP_SELECT_BUILDINGS_IN_THE_INVENTORY_1]
+在 物 品 栏 中 选 择 建 筑 并 将 其 放 置 在 高 亮 位 置。
+要 移 除 建 筑， 可 在 画 面 中 选 中 它 并 轻 触 叉 号 图 标。
+
+[HELP_SOME_RUNES_HAVE_RESOURCES_ON_THEM]
+部 分 符 文 上 带 有 资 源。 匹 配 这 些 符 文 即 可 收 集 建 造 奇 迹 所 需 的 资 源。
+
+已 收 集 的 资 源 会 显 示 在 屏 幕 顶 部 的 图 标 上。
+
+资 源 数 量 有 限。 随 着 资 源 耗 尽， 棋 盘 上 会 出 现 空 符 文。 带 有 资 源 的 符 文 可 与 同 色 空 符 文 进 行 匹 配。
+
+[HELP_THERE_ARE_COLORED_CELLS_ON_THE_BOARD]
+棋 盘 上 有 彩 色 方 格。 使 用 同 色 符 文 在 该 方 格 上 方 完 成 匹 配， 即 可 解 锁 奖 励 小 游 戏。
+
+[HELP_THE_CORNERSTONE_APPEARS_WHEN_ALL]
+击 碎 所 有 瓷 砖 后 会 出 现 基 石。 在 其 下 方 进 行 匹 配， 让 基 石 掉 落 出 棋 盘 即 可 赢 得 本 关。
+
+[HELP_THE_VILLAGE_IS_THE_PLACE_WHERE_YOU]
+在 村 庄 中， 你 可 以 解 锁 新 建 筑、 购 买 装 饰 物 并 解 锁 特 殊 物 品。
+
+[HELP_THIS_MINI_GAME_IS_AVAILABLE_IN_THE]
+此 小 游 戏 可 在 村 庄 的 研 究 所 中 游 玩。
+移 动 石 块 以 收 集 棋 盘 上 的 球 体。
+如 果 陷 入 死 局， 请 使 用 “重 置”。
+完 成 关 卡 即 可 解 锁 额 外 道 具。
+
+[HELP_TOUCH_A_RESOURCE_YOU_GATHERED_AND]
+轻 触 高 亮 区 域， 用 收 集 到 的 资 源 建 造 奇 迹。
+
+[HELP_TOUCH_THIS_BUTTON_TO_SHUFFLE_THE]
+点 击 此 按 钮 可 重 排 符 文。 每 次 进 行 匹 配 都 会 为 该 按 钮 充 能。
+
+[HELP_TOUCH_THIS_BUTTON_TO_USE_ALL_RESOURCES]
+点 击 此 按 钮 可 自 动 使 用 所 有 资 源。
+
+[HELP_USE_COINS_TO_BUY_DECORATIONS_AND]
+使 用 金 币 购 买 装 饰 物 并 放 置 在 村 庄 中。
+要 收 回 金 币， 请 按 照 删 除 建 筑 的 方 式 删 除 装 饰 物。
+
+[HELP_USE_EXTRA_POWER_UPS_TO_COMPLETE]
+使 用 额 外 道 具 可 以 更 快 完 成 关 卡。
+额 外 道 具 会 按 自 动 顺 序 充 能， 但 你 随 时 可 以 指 定 下 一 个 要 充 能 的 道 具。
+
+[HELP_VARIOUS_ACHIEVEMENTS_UNLOCK_SPECIAL]
+完 成 各 项 成 就 可 以 为 你 的 村 庄 解 锁 特 殊 物 品。
+查 看 村 庄 物 品 栏 中 的 对 应 标 签 页， 了 解 可 放 置 在 村 庄 中 的 物 品。
+
+[HELP_VILLAGE]
+村 庄
+
+[HELP_WATCH_THE_TIMER_IF_TIME_RUNS_OUT]
+留 意 计 时 器。 若 时 间 耗 尽， 你 必 须 重 玩 本 关。
+
+[HELP_WHEN_THE_BONUS_MATCH_APPEARS_MAKE]
+当 奖 励 匹 配 出 现 时， 尽 快 完 成 指 定 的 匹 配 以 赢 得 额 外 时 间。
+
+[LEVELEDITOR_0]
+0
+
+[LEVELEDITOR_100]
+100
+
+[LEVELEDITOR_99_99]
+99/99
+
+[LEVELEDITOR_A]
+A
+
+[LEVELEDITOR_LEVEL]
+关 卡
+
+[LEVELEDITOR_MODE]
+模 式：
+
+[LEVELEDITOR_PLACED_DOMINO]
+已 放 骨 牌：
+
+[LEVELEDITOR_REGULAR]
+常 规
+
+[LEVELEDITOR_RESET]
+重 置
+
+[LEVELEDITOR_SAVE]
+保 存
+
+[LEVELEDITOR_SUBLEVEL]
+子 关 卡
+
+[LEVELEDITOR_TEST]
+测 试
+
+[LEVELEDITOR_TIME]
+时 间：
+
+[MAINMENU_1_0_0]
+1.0.0
+
+[MAINMENU_ACHIEVEMENTS]
+成 就
+
+[MAINMENU_ANCIENT_ALIEN_MAKEOVER]
+远 古 外 星 人 大 改 造
+
+[MAINMENU_BLUEPRINT]
+蓝 图
+
+[MAINMENU_BONUS_CONTENT]
+奖 励 内 容
+
+[MAINMENU_CHANGE_PROFILE]
+切 换 档 案
+
+[MAINMENU_COLLECTORS_EDITION]
+典 藏 版
+
+[MAINMENU_DOMINO]
+多 米 诺
+
+[MAINMENU_EXIT]
+退 出
+
+[MAINMENU_GAME_CENTER]
+Game Center
+
+[MAINMENU_LINK_GAME_CENTER_ACCOUNT_TO]
+关 联 Game   Center 账 号 至 
+
+[MAINMENU_LOGGING_IN]
+正 在 登 录...
+
+[MAINMENU_LOG_INTO_GAME_CENTER_TO_LINK_TO]
+登 录 Game   Center 以 关 联 至
+
+[MAINMENU_LVL_ED]
+关 卡 编 辑
+
+[MAINMENU_MORE_WONDERS_TO_BUILD]
+更 多 奇 迹 等 你 建 造！
+
+[MAINMENU_NOT_SYNCED]
+未 同 步
+
+[MAINMENU_NOT_SYNCED_TAP_TO_SWITCH_TO]
+未 同 步。 点 击 切 换 至 
+
+[MAINMENU_OPTIONS]
+选 项
+
+[MAINMENU_PLAY]
+开 始
+
+[MAINMENU_PROFILE_CHECK]
+档 案 检 查
+
+[MAINMENU_PROFILE_DATA_HAS_EXPIRED_IT_HAS]
+档 案 数 据 已 过 期 并 被 删 除 （此 消 息 仅 在 开 发 阶 段 显 示）。
+
+[MAINMENU_RESEARCHLAB]
+研 究 所
+
+[MAINMENU_SYNCED]
+已 同 步
+
+[MAINMENU_TEXT]
+文 本
+
+[MAINMENU_WELCOME]
+欢 迎，
+
+[MAINMENU_WELCOME_PLAYER]
+欢 迎，
+玩 家！
+
+[MAINMENU_WONDER_ED]
+奇 迹 编 辑
+
+[MAIN_ARE_YOU_SURE]
+确 定 吗？
+
+[MAIN_LEAVE_7_WONDERS]
+离 开 《七 大 奇 迹》？
+
+[MAP_]
+%
+
+[MAP_200_MILES_NORTHWEST_OF_THE_MODERN]
+这 座 古 城 位 于 现 代 印 度 德 瓦 尔 卡 市 西 北 200 英 里 处， 是 在 坎 贝 湾 水 下 被 发 现 的。 它 的 年 代 无 法 准 确 测 定， 但 有 人 认 为 它 是 地 球 上 最 古 老 的 城 市…… 建 于 9 千 至 3.2 万 年 前。 年 代 证 据 一 直 是 个 激 烈 的 争 议 焦 点， 因 为 如 此 久 远 的 历 史 意 味 着 在 考 古 学 家 认 定 的 文 明 建 造 者 出 现 之 前， 这 片 被 淹 没 的 土 地 上 就 已 存 在 高 度 发 达 的 文 明。 然 而， 其 先 进 的 建 造 技 术 正 指 向 了 星 际 帮 手 的 介 入。
+
+村 庄 被 传 送 到 了 施 工 现 场， 行 会 在 那 里 建 造 了 一 座 宏 伟 的 居 所 来 纪 念 奎 师 那 神。 当 地 居 民 把 被 传 送 的 高 原 和 UFO 误 传 为 “飞 毯”。
+
+[MAP_99]
+99
+
+[MAP_ADVANCED]
+进 阶
+
+[MAP_ARE_YOU_SURE]
+确 定 吗？
+
+[MAP_AT_AN_ELEVATION_OF_12_000_FEET_NEAR]
+在 玻 利 维 亚 蒂 瓦 纳 库 附 近 海 拔 12,000 英 尺 的 地 方， 矗 立 着 远 古 外 星 人 理 论 家 眼 中 最 令 人 费 解 的 建 筑 遗 址。 巨 大 的 石 块 严 丝 合 缝 地 拼 合 在 一 起， 其 中 一 些 呈 “H” 形。 石 块 切 割 得 笔 直 完 美， 边 缘 锋 利 得 轻 轻 一 碰 就 能 划 伤 人。 每 块 石 料 重 达 100 至 150 吨， 采 自 10 英 里 外 的 采 石 场。 细 部 雕 刻 的 内 外 切 口 均 呈 现 完 美 的 90 度 直 角， 钻 孔 深 度 一 致、 间 距 精 准。 大 多 数 巨 石 块 硬 度 极 高， 仅 次 于 钻 石。
+
+现 代 建 筑 师 坦 言 无 法 重 现 普 玛 彭 古 的 精 密 工 艺。 第 七 工 匠 行 会 的 一 位 发 言 人 声 称 该 建 筑 曾 是 的 喀 喀 湖 的 着 陆 基 地 码 头， 他 曾 留 下 名 言： “爱 护 你 的 外 星 工 具， 它 们 也 会 回 报 你。”
+
+[MAP_CANCEL]
+取 消
+
+[MAP_CHANGING_DIFFICULT_RESET_CURENT]
+更 改 难 度 将 重 置 当 前 奇 迹 进 度
+
+[MAP_COLLECTORS_EDITION_G_ONLY_G]
+典 藏 版 <G>专 属</G>
+
+[MAP_COMPLETE_EACH_WONDER_WITH_A_B_OR]
+以 <b>或 更 高</b> 评 级 完 成 每 座 奇 迹 即 可 解 锁。
+
+[MAP_EXCLUSIVE_COLLECTORS_EDITION_WONDER]
+典 藏 版 专 属 奇 迹！
+
+[MAP_EXIT]
+退 出
+
+[MAP_INSANE]
+疯 狂
+
+[MAP_LOCATED_IN_ANGKOR_CAMBODIA_BAYON]
+位 于 柬 埔 寨 吴 哥 的 巴 戎 寺 象 征 着 宇 宙 中 心 以 及 印 度 教 诸 神 在 人 间 的 居 所。 它 以 众 多 高 塔 和 露 台 上 的 200 尊 巨 大 石 像 面 孔 而 闻 名， 其 中 许 多 石 像 充 当 着 宇 宙 星 象 标 记。 长 廊 上 雕 刻 着 印 度 神 话 场 景， 包 括 远 古 的 空 中 激 战 以 及 一 只 剑 龙。 建 造 这 座 寺 庙 所 需 的 500 万 吨 砂 岩 均 采 自 25 英 里 之 外。
+
+1431 年， 天 空 中 出 现 奇 异 物 体 的 目 击 事 件 后， 巴 戎 寺 和 吴 哥 窟 的 所 有 人 便 神 秘 消 失 了。
+
+[MAP_LOCATED_IN_WHAT_IS_NOW_CHIAPAS_MEXICO]
+位 于 如 今 墨 西 哥 恰 帕 斯 州 的 帕 伦 克 碑 铭 神 庙， 是 玛 雅 帝 国 规 模 最 大 的 阶 梯 金 字 塔 建 筑， 也 是 为 帕 卡 尔 国 王 建 造 的 陵 墓 纪 念 碑。 这 位 身 材 高 大 的 玛 雅 统 治 者 被 认 为 来 自 群 星 之 中， 他 的 石 棺 上 刻 有 一 幅 仿 佛 正 在 驾 驶 太 空 飞 行 器 的 画 面， 脚 踏 板 和 呼 吸 装 置 一 应 俱 全。 遍 布 神 庙 和 宫 殿 的 象 形 文 字， 都 是 工 匠 们 严 格 按 照 外 星 人 提 供 的 规 格 精 心 雕 琢 而 成 的。
+
+凭 借 精 密 的 星 图 和 测 绘 技 术， 工 匠 们 确 保 金 字 塔 与 吉 萨 大 金 字 塔 位 于 同 一 纬 度 线 上。
+
+与 其 他 玛 雅 建 筑 一 样， 行 会 不 得 不 开 采 云 母 并 长 途 运 输 来 “装 饰” 这 座 建 筑 群。 一 位 工 头 抱 怨 道： “真 要 命！ 这 玩 意 儿 除 了 做 隔 热 盾 之 外 还 有 啥 用。” 废 话。
+
+[MAP_NORMAL]
+普 通
+
+[MAP_NOT_AVAILABLE_IN_G_DEMO_G]
+<G>试 玩 版</G>
+暂 不 可 用
+
+[MAP_OVER_14_000_YEARS_AGO_ON_A_LAVISH]
+14,000 多 年 前， 在 日 本 海 岸 外 一 座 富 饶 的 岛 屿 上， 人 们 建 造 了 一 座 高 90 英 尺、 长 490 英 尺、 宽 130 英 尺 的 巨 型 纪 念 碑。 工 匠 们 用 大 量 “土 偶” 雕 像 装 饰 此 地。 这 些 身 穿 宇 航 服、 佩 戴 护 目 镜 的 土 偶， 是 对 当 时 外 星 访 客 的 崇 敬 写 照。
+
+工 人 们 本 该 察 觉 不 对 劲， 因 为 建 造 地 点 就 在 “龙 三 角” 海 域。 当 纪 念 碑 沉 入 海 底 并 被 用 作 秘 密 水 下 UFO 基 地 时， 工 人 与 外 星 人 的 关 系 也 跌 入 了 谷 底。
+
+[MAP_PALENQUE]
+帕 伦 克
+
+[MAP_PLAY]
+开 始
+
+[MAP_SANLIURFA_TURKEY_WAS_THE_SITE_OF]
+土 耳 其 尚 勒 乌 尔 法 的 这 处 建 筑 遗 址， 其 年 代 远 远 早 于 现 代 考 古 学 家 的 理 论 认 知。 它 被 公 认 为 已 知 最 古 老 的 人 造 宗 教 建 筑， 而 工 人 们 至 今 仍 记 得 12,000 年 前 那 场 酷 热 难 耐 的 施 工。 在 那 个 年 代， 简 陋 的 燧 石 凿 根 本 无 法 完 成 如 此 精 致 的 雕 刻， 于 是 他 们 借 用 了 外 星 科 技 才 让 这 项 工 程 得 以 实 现。
+
+这 20 座 直 径 在 30 至 100 英 尺 不 等 的 圆 形 建 筑， 采 用 了 从 350 多 英 尺 外 采 石 场 运 上 山 顶 的 石 灰 岩 板 进 行 装 饰。 谢 天 谢 地 有 磁 悬 浮 技 术， 否 则 根 本 没 有 足 够 的 树 木 用 来 滚 运 巨 石。 由 于 工 地 清 理 得 十 分 彻 底， 在 目 前 已 发 掘 的 4 座 建 筑 中 未 发 现 任 何 工 具。
+
+[MAP_SELECT_NEXT_WONDER]
+选 择 下 一 个 奇 迹
+
+[MAP_TEMPLE_OF_INSCRIPTION]
+碑 铭 神 庙
+
+[MAP_THE_11_CHURCHES_OF_LALIBELA_ETHIOPIA]
+埃 塞 俄 比 亚 拉 利 贝 拉 的 11 座 教 堂， 是 奉 命 在 一 整 块 坚 硬 的 岩 石 中 从 地 下 凿 刻 而 成 的。 梅 森 曾 断 言 这 是 不 可 能 完 成 的 任 务 并 威 胁 辞 职。 由 于 建 筑 意 义 与 工 程 难 度 同 样 重 大， 外 星 人 同 意 加 入 24 小 时 轮 班 作 业 协 助 施 工。 人 类 与 外 星 科 技 通 力 协 作， 完 成 了 岩 石 雕 琢 与 碎 石 清 理 工 作。
+
+建 成 之 后， 其 中 一 座 教 堂 曾 短 暂 安 放 过 约 柜。 如 今， 远 古 外 星 人 理 论 家 和 神 学 家 仍 在 争 论 约 柜 中 究 竟 装 着 什 么。 当 年 第 七 工 匠 行 会 的 工 人 们 被 迫 与 外 星 人 签 署 了 保 密 协 议， 因 此 从 未 记 录 下 里 面 真 正 的 物 件。 剧 透 一 下！ 约 柜 如 今 存 放 在 埃 塞 俄 比 亚 阿 克 苏 姆 的 圣 玛 利 亚 锡 安 教 堂 中。
+
+[MAP_THE_GREAT_PYRAMID_IS_THE_OLDEST]
+大 金 字 塔 是 古 代 世 界 七 大 奇 迹 中 最 古 老 的 一 座， 也 是 唯 一 基 本 保 存 完 好 的 一 座。 建 造 共 使 用 了 2,300,000 块 平 均 重 达 2.5 吨 的 巨 石， 历 时 二 十 年 完 工， 相 当 于 每 15 秒 就 要 成 型 并 安 放 一 块 巨 石。
+
+这 里 既 没 有 墓 室， 也 没 有 象 形 文 字。 外 星 人 将 它 设 计 成 了 一 座 氢 能 发 电 厂。 大 走 廊 中 的 震 动 在 王 后 室 产 生 共 振， 转 化 为 微 波 能 量 从 通 道 射 出， 直 达 母 舰， 再 由 母 舰 传 输 并 激 活 全 球 各 地 的 特 殊 遗 址。 在 一 群 工 人 庆 祝 这 项 壮 举 时， 一 名 学 徒 急 着 送 茶 点 不 小 心 绊 倒， 导 致 整 套 装 置 短 路。 由 于 建 造 过 程 没 有 留 下 任 何 笔 记， “哎 呀” 这 个 词 就 此 诞 生 了。
+
+[MAP_THE_SUMERIAN_CITY_OF_NINEVEH_IN]
+位 于 伊 拉 克 卡 拉 赫 的 苏 美 尔 古 城 尼 尼 微 是 古 代 最 古 老 的 城 市 之 一， 其 历 史 可 追 溯 至 公 元 前 6,000 年。 城 中 矗 立 着 一 座 宏 伟 的 塔 庙 金 字 塔， 用 以 供 奉 伊 什 塔 尔 女 神。
+
+尼 尼 微 后 来 成 为 了 阿 努 纳 奇 （意 为 “从 天 而 降 者”） 的 居 所。 从 楔 形 文 字 文 献 的 译 文 中 可 知， 阿 努 纳 奇 是 知 识 与 启 蒙 的 传 播 者。 他 们 来 到 地 球 的 目 的， 是 为 了 获 取 黄 金 用 于 太 空 飞 船， 并 为 其 母 星 大 气 层 反 射 红 外 线。 工 匠 行 会 经 常 发 现 阿 努 纳 奇 那 副 高 高 在 上 的 精 英 派 头 实 在 令 人 难 以 忍 受， 这 甚 至 多 次 引 发 了 工 人 罢 工。
+
+[MAP_THE_TEMPLE_OF_SOLOMON_WAS_BUILT]
+所 罗 门 圣 殿 于 公 元 前 957 年 建 于 耶 路 撒 冷 圣 殿 山。 这 里 被 视 为 地 球 上 最 神 圣 之 地， 也 是 自 然 能 量 牵 引 力 最 强 的 地 方， 三 大 宗 教 皆 汇 聚 于 此。 可 以 说， 工 匠 行 会 在 这 里 完 成 了 他 们 最 杰 出 的 作 品。
+
+石 板 地 基 为 传 说 中 负 责 监 督 施 工 的 “绿 毯” 提 供 了 绝 佳 的 着 陆 坪。 这 里 的 黄 金 储 量 比 地 球 上 任 何 其 他 地 方 都 要 丰 富， 因 此 吸 引 了 外 星 人 前 来。 他 们 将 其 视 为 一 座 星 际 之 门， 而 至 圣 所 则 被 用 来 安 放 约 柜。
+
+[MAP_WORKERS_GUILD_7_BEGAN_THEIR_JOINT]
+第 七 工 匠 行 会 在 黎 巴 嫩 贝 卡 谷 地 的 巴 勒 贝 克 开 启 了 他 们 的 联 合 建 造 工 程。 这 里 是 第 一 座 外 星 飞 船 着 陆 坪 的 所 在 地。 巨 大 的 平 台 上 堆 砌 着 重 逾 1,500 吨、 尺 寸 达 68 × 14 × 14 英 尺 的 巨 石—— 它 们 是 地 球 上 最 大 的 人 工 加 工 石 块！ 起 初 工 人 们 以 为 建 造 蓝 图 只 是 某 种 星 际 玩 笑， 直 到 外 星 人 分 发 了 用 于 搬 运 和 吊 装 巨 石 的 科 技， 大 家 的 抱 怨 才 平 息 下 来。
+
+没 有 人 能 抵 挡 在 现 成 平 台 上 盖 建 筑 的 诱 惑， 后 来 许 多 占 建 者 都 在 遗 址 上 方 修 建 了 新 建 筑， 其 中 就 包 括 亚 历 山 大 大 帝。 他 打 算 为 宙 斯 建 造 一 座 赫 利 奥 波 利 斯 （太 阳 城）。 行 会 抓 住 商 机， 不 顾 外 星 人 的 抗 议 也 接 下 了 这 份 合 同。
+
+[MAP_ZEN]
+禅 意
+
+[NEWEXTRATABLET_NEW_EXTRA_POWER_UP_UNLOCKED]
+已 解 锁 新 额 外 道 具！
+
+[NEWEXTRATABLET_WELL_DONE]
+干 得 漂 亮
+
+[NEWEXTRA_NEW_EXTRA_POWER_UP_UNLOCKED]
+已 解 锁 新 额 外 道 具！
+
+[NEWEXTRA_OK]
+确 定
+
+[NEWEXTRA_WELL_DONE]
+干 得 漂 亮
+
+[NEWSPEC_AQUATICUS]
+阿 奎 提 库 斯
+
+[NEWSPEC_A_NEW_CRAFTSMAN_JOINED_THE_CREW]
+新 工 匠 加 入 了 团 队—— 加 登 尼 亚！
+现 在 你 可 以 用 植 物 和 绿 植 装 点 你 的 奇 迹 了！
+
+[NEWSPEC_A_NEW_CRAFTSMAN_JOINED_THE_CREW_1]
+新 工 匠 加 入 了 团 队—— 阿 奎 提 库 斯！
+现 在 你 可 以 用 喷 泉 和 池 塘 装 点 你 的 奇 迹 了！
+
+[NEWSPEC_A_NEW_CRAFTSMAN_JOINED_THE_CREW_2]
+新 工 匠 加 入 了 团 队—— 普 拉 斯 姆 斯！
+现 在 你 的 奇 迹 可 以 产 生 能 量 了！
+
+[NEWSPEC_CARATUS]
+卡 拉 图 斯
+
+[NEWSPEC_GARDENIA]
+加 登 尼 亚
+
+[NEWSPEC_MEET_CARATUS_THE_GUILDS_NEW_MASTER]
+认 识 一 下 行 会 的 新 任 大 师 级 工 匠—— 卡 拉 图 斯。
+现 在 你 可 以 用 黄 金 装 点 你 的 奇 迹 了！
+
+[NEWSPEC_NEW_SPECIALIST]
+新 专 家 加 入！
+
+[NEWSPEC_OK]
+确 定
+
+[NEWSPEC_PLASMUS]
+普 拉 斯 姆 斯
+
+[NoSteamMessage]
+Steam 未 在 运 行。
+您 必 须 先 启 动 Steam
+才 能 游 玩 本 游 戏。
+
+[OPTIONS_CREDITS]
+制 作 人 员
+
+[OPTIONS_ENGLISH]
+英 语
+
+[OPTIONS_EXIT_TO_MENU]
+返 回 主 菜 单
+
+[OPTIONS_FULL_SCREEN]
+全 屏
+
+[OPTIONS_HELP]
+帮 助
+
+[OPTIONS_LANGUAGE]
+语 言
+
+[OPTIONS_MUSIC]
+音 乐
+
+[OPTIONS_OK]
+确 定
+
+[OPTIONS_PLAY]
+开 始
+
+[OPTIONS_SOUND]
+音 效
+
+[OPTIONS_TIPS_OFF]
+关 闭 提 示
+
+[OPTIONS_WIDE_SCREEN]
+宽 屏
+
+[PaidStructure_Balloon]
+热 气 球
+
+[PaidStructure_Blossom]
+花 树
+
+[PaidStructure_Bridge]
+桥 梁
+
+[PaidStructure_Bush]
+灌 木
+
+[PaidStructure_Flag]
+“七 大 奇 迹” 旗 帜
+
+[PaidStructure_FlowerBed]
+花 坛
+
+[PaidStructure_Fountain]
+喷 泉
+
+[PaidStructure_GoldenStatue]
+黄 金 雕 像
+
+[PaidStructure_Palm]
+棕 榈 树
+
+[PaidStructure_Pond]
+池 塘
+
+[PaidStructure_RuneStone]
+象 形 文 字 石 碑
+
+[PaidStructure_Snail]
+石 雕 蜗 牛
+
+[PaidStructure_Stella]
+纪 念 石 碑
+
+[PaidStructure_Teleport]
+传 送 门
+
+[PaidStructure_Tree]
+树 木
+
+[PaidStructure_UFO]
+“UFO” 纪 念 碑
+
+[PaidStructure_WorkerStatue]
+工 人 雕 像
+
+[RECAP_5_6]
+5/6
+
+[RECAP_9]
++9
+
+[RECAP_BONUS_MATCHES]
+奖 励 匹 配：
+
+[RECAP_BONUS_MATCHES_0]
+奖 励 匹 配： 0
+
+[RECAP_NO]
+否
+
+[RECAP_OK]
+确 定
+
+[RECAP_RECAP_TOTAL_SCORE_0]
+总 分 汇 总： 0
+
+[RECAP_TIME_BONUS]
+时 间 奖 励：
+
+[RECAP_TIME_BONUS_0]
+时 间 奖 励： 0
+
+[RECAP_TOTAL_SCORE]
+总 分：
+
+[RECAP_WELL_DONE]
+干 得 好！
+
+[RECAP_YES]
+是
+
+[REGULARGAME_0_6]
+0/6
+
+[REGULARGAME_23]
+23
+
+[REGULARGAME_900_500_400]
+900,500,400
+
+[REGULARGAME_BONUS_MATCH]
+奖 励
+消 除
+
+[REGULARGAME_LEVEL]
+关 卡：
+
+[REGULARGAME_LEVEL_21]
+关 卡： 21
+
+[REGULARGAME_NO_MORE_MOVES]
+无 步 可 走
+
+[REGULARGAME_OK]
+确 定
+
+[REGULARGAME_PORTAL_PARTS]
+传 送 门 部 件
+
+[REGULARGAME_PUT_ALL]
+全 部 放 入
+
+[REGULARGAME_SCORE]
+分 数
+
+[REGULARGAME_SHUFFLE]
+重 排
+
+[REGULARGAME_SHUFFLING_THE_BOARD]
+正 在 重 排 棋 盘
+
+[RESEARCHLABGAME_HOME]
+主 页
+
+[RESEARCHLABGAME_OK]
+确 定
+
+[RESEARCHLABGAME_RESET]
+重 置
+
+[RESEARCHLABGAME_ROLL_YOUR_MOUSE_OVER_THE_STONE_AND]
+将 鼠 标 悬 停 在 石 块 上 并 选 择 移 动 方 向。
+移 动 石 块 以 收 集 所 有 球 体。
+如 果 陷 入 死 角， 请 使 用 “重 置”。
+
+[RESEARCHLABGAME_TOUCH_A_STONE_AND_SLIDE_IT_IN_THE]
+轻 触 石 块 并 向 所 需 方 向 滑 动。
+移 动 石 块 以 收 集 所 有 球 体。
+如 果 陷 入 死 角， 请 使 用 “重 置”。
+
+[SCORESCREEN_999_999_999]
+999 999 999
+
+[SCORESCREEN_ALEXANDER_THE_GREATE]
+亚 历 山 大 大 帝
+
+[SCORESCREEN_COMPLETE_ALL_LEVELS_IN_THE_DIAMOND]
+完 成 钻 石 多 米 诺 矿 井 游 戏 中 的 所 有 关 卡。
+
+[SCORESCREEN_HIGH_SCORES]
+高 分 榜
+
+[SCORESCREEN_J]
+J
+
+[SCORESCREEN_K]
+K
+
+[SCORESCREEN_OK]
+确 定
+
+[SCORESCREEN_OPTIONS]
+选 项
+
+[SCORESCREEN_SNAILY]
+蜗 牛
+
+[SCORESCREEN_SPACE_EATER]
+太 空 吞 噬 者
+
+[SCORESCREEN_THE_TEMPLE_OF_INSCRIPTION_IN_PALENQUE]
+帕 伦 克 铭 文 神 庙
+
+[SCORESCREEN_TITLE]
+标 题
+
+[SELECTDIFFICULTY_ADVANCED]
+进 阶
+
+[SELECTDIFFICULTY_INSANE]
+疯 狂
+
+[SELECTDIFFICULTY_NORMAL]
+普 通
+
+[SELECTDIFFICULTY_OK]
+确 定
+
+[SELECTDIFFICULTY_SELECT_DIFFICULTY]
+选 择 难 度
+
+[SELECTDIFFICULTY_THERE_IS_NO_TIME_LIMIT_HERE_PLAY]
+这 里 没 有 时 间 限 制。 计 时 器 已 冻 结， 按 你 自 己 的 节 奏 游 玩 吧。
+
+[SELECTDIFFICULTY_THIS_IS_THE_RECOMMENDED_SETTING]
+这 是 第 7 工 人 公 会 推 荐 的 设 置， 施 工 既 快 捷 又 安 全。
+
+[SELECTDIFFICULTY_THIS_IS_THE_SETTING_FOR_SKILLED]
+此 设 置 适 合 已 熟 练 掌 握 工 具 箱 中 所 有 工 具 的 资 深 公 会 成 员。
+
+[SELECTDIFFICULTY_THIS_SETTING_IS_FOR_NON_UNION_WORKERS]
+此 设 置 适 合 那 些 为 了 最 高 荣 誉 而 毫 无 顾 忌、 拼 命 干 活 的 非 公 会 工 人。
+
+[SELECTDIFFICULTY_ZEN]
+禅 意
+
+[SELECTLANGUAGE_ENGLISH]
+英 语
+
+[SELECTPROFILE_DELETE_PROFILE]
+删 除 存 档
+
+[SELECTPROFILE_DELETE_THIS_PROFILE]
+确 定 要 删 除 此 存 档 吗？
+
+[SELECTPROFILE_ENTER_NAME]
+输 入 名 称
+
+[SELECTPROFILE_NEW_PROFILE]
+新 建 存 档
+
+[SELECTPROFILE_OK]
+确 定
+
+[SELECTPROFILE_PLAYER_NAME_01]
+玩 家 名 称 01
+
+[SELECTPROFILE_SELECT_PROFILE]
+选 择 存 档
+
+[SELECTPROFILE_THIS_PROFILE_ALREADY_EXIST_PLEASE]
+该 存 档 已 存 在。
+请 输 入 其 他 名 称。
+
+[STORESCREEN_ALREADY_PURCHASED]
+已 购 买
+
+[STORESCREEN_B_B_11_MYSTICAL_LOCATIONS_B_B_OVER]
+<b> </b>11 个 神 秘 地 点
+<b> </b> 超 过 75 个 关 卡
+<b> </b> 装 扮 你 的 村 庄
+
+[SteamTitle]
+Steam
+
+[TIMEOVER_PLAY_AGAIN]
+再 玩
+一 次？
+
+[TIMEOVER_TIMES_UP]
+时 间 到！
+
+[TIPS_ACHIEVEMENT_BUILDINGS_ARE_UNLOCKED]
+成 就 建 筑 通 过 完 成 游 戏 中 的 成 就 来 解 锁。
+
+[TIPS_A_WORMHOLE_BONUS_IS_CREATED_BY_ACTIVATING]
+激 活 多 个 直 线 或 十 字 奖 励 即 可 生 成 虫 洞 奖 励。 将 它 与 任 意 相 邻 符 文 交 换， 可 清 除 15 个 随 机 符 文。
+
+[TIPS_BUILDINGS_CAN_ALSO_BE_RELOCATED]
+建 筑 也 可 以 重 新 安 置。 现 在 请 选 择 着 陆 坪。
+
+[TIPS_BUILD_THE_WONDER_BY_CLICKING_OUTLINED]
+点 击 标 有 轮 廓 的 区 域 来 建 造 奇 迹。
+
+[TIPS_BUILD_THE_WONDER_BY_TOUCHING_OUTLINED]
+轻 触 标 有 轮 廓 的 区 域 来 建 造 奇 迹。
+
+[TIPS_CHOOSE_ANY_DECORATION_WHICH_YOU]
+选 择 任 意 你 有 足 够 金 币 购 买 的 装 饰 物。
+
+[TIPS_CLICK_X_TO_REMOVE_YOUR_BUILDING]
+点 击 “X” 移 除 你 的 建 筑， 然 后 从 下 方 菜 单 中 重 新 选 择 它， 将 其 放 置 在 其 他 位 置。
+
+[TIPS_COLLAPSE_CLUSTERS_OF_3_OR_MORE_SIMILAR]
+消 除 3 个 或 更 多 相 同 符 文 组 成 的 符 文 簇 以 清 除 方 格。 点 击 并 拖 动 以 匹 配 相 邻 的 同 色 符 文。
+
+
+
+
+
+
+当 路 径 畅 通 时， 工 人 就 会 前 去 拾 取 一 块 蓝 图 碎 片。
+
+让 工 人 们 收 集 全 部 6 块 碎 片， 为 你 的 村 庄 解 锁 新 建 筑！
+
+[TIPS_COLLAPSE_CLUSTERS_OF_3_OR_MORE_SIMILAR_1]
+消 除 3 个 或 更 多 相 同 符 文 组 成 的 符 文 簇 以 清 除 方 格。 轻 触 并 滑 动 以 匹 配 相 邻 的 同 色 符 文。
+
+
+
+
+
+
+当 路 径 畅 通 时， 工 人 就 会 前 去 拾 取 一 块 蓝 图 碎 片。
+
+让 工 人 们 收 集 全 部 6 块 碎 片， 为 你 的 村 庄 解 锁 新 建 筑！
+
+[TIPS_COLLECT_ALL_6_BLUEPRINT_PIECES_TO]
+收 集 全 部 6 块 蓝 图 碎 片， 为 你 的 村 庄 解 锁 新 建 筑。
+
+[TIPS_CONGRATULATIONS_YOU_HAVE_A_NEW_BUILDING]
+恭 喜！
+
+你 的 村 庄 有 了 一 座 新 建 筑—— 研 究 实 验 室。
+在 这 里 你 可 以 游 玩 小 游 戏， 帮 助 科 学 家 研 发 新 技 术， 以 加 快 奇 迹 的 建 造 速 度。
+实 验 室 发 光 表 示 你 有 新 关 卡 可 以 游 玩。
+
+完 成 小 游 戏 关 卡 即 可 解 锁 额 外 道 具！
+
+现 在 就 游 玩 第 一 关， 赢 取 你 的 第 一 个 额 外 道 具 吧。
+
+[TIPS_DECORATIONS_CAN_BE_RELOCATED_JUST]
+装 饰 物 和 建 筑 一 样 可 以 重 新 安 置。 赚 取 更 多 金 币， 为 你 的 村 庄 购 买 更 多 装 饰 物 吧。
+
+[TIPS_MATCHING_4_RUNES_CREATES_A_LINE]
+匹 配 4 个 符 文 可 生 成 直 线 奖 励。 将 它 与 任 意 相 邻 符 文 交 换， 即 可 清 除 整 行。
+
+[TIPS_MATCH_5_OR_MORE_RUNES_TO_CREATE]
+匹 配 5 个 或 更 多 符 文 可 生 成 十 字 奖 励。 将 它 与 任 意 相 邻 符 文 交 换， 即 可 清 除 整 行 和 整 列。
+
+[TIPS_NEXT_SELECT_ANY_HIGHLIGHTED_LOCATION]
+接 下 来， 选 择 任 意 高 亮 位 置 来 放 置 你 的 装 饰 物。
+
+[TIPS_NEXT_SELECT_A_HIGHLIGHTED_LOCATION]
+接 下 来， 选 择 一 个 高 亮 位 置 来 建 造 着 陆 坪。
+
+[TIPS_POWER_UPS_ARE_SPECIAL_ABILITIES]
+道 具 是 可 应 用 于 棋 盘 的 特 殊 能 力。
+
+将 任 意 已 充 能 的 道 具 拖 动 到 棋 盘 上 你 想 使 用 的 位 置。
+
+点 击 你 想 充 能 的 道 具， 黄 金 充 能 站 就 会 移 动 到 它 上 方。 充 能 站 不 会 移 动 到 已 充 能 的 道 具 上。
+
+[TIPS_POWER_UPS_ARE_SPECIAL_ABILITIES_1]
+道 具 是 可 应 用 于 棋 盘 的 特 殊 能 力。
+
+将 任 意 已 充 能 的 道 具 滑 动 到 棋 盘 上 你 想 使 用 的 位 置。
+
+轻 触 你 想 充 能 的 道 具， 黄 金 充 能 站 就 会 移 动 到 它 上 方。 充 能 站 不 会 移 动 到 已 充 能 的 道 具 上。
+
+[TIPS_SOME_RUNES_HAVE_RESOURCES_ON_THEM]
+部 分 符 文 上 带 有 资 源。 匹 配 这 些 符 文 即 可 收 集 对 应 资 源。
+
+已 收 集 的 用 于 建 造 奇 迹 的 资 源 会 显 示 在 屏 幕 顶 部 的 图 标 旁。
+
+资 源 数 量 有 限。 资 源 耗 尽 后， 空 符 文 会 填 满 棋 盘。 带 有 资 源 的 符 文 可 以 与 同 色 空 符 文 匹 配。
+
+[TIPS_SWAP_RUNES_TO_MAKE_MATCHES_OF_3]
+交 换 符 文 以 进 行 3 个 或 更 多 同 色 匹 配。 不 断 消 除 以 击 碎 棋 盘 上 的 所 有 背 景 方 格。
+
+
+
+
+
+在 彩 色 格 子 上 使 用 同 色 符 文 进 行 匹 配， 即 可 解 锁 小 游 戏。
+
+[TIPS_THE_CORNERSTONE_APPEARS_WHEN_ALL]
+当 所 有 方 格 都 被 击 碎 后， 基 石 就 会 出 现。
+
+在 基 石 下 方 进 行 匹 配 消 除， 使 其 掉 落 出 棋 盘 即 可 赢 得 本 关。
+
+[TIPS_TOUCH_X_TO_REMOVE_YOUR_BUILDING]
+轻 触 “X” 移 除 你 的 建 筑， 然 后 从 下 方 菜 单 中 重 新 选 择 它， 将 其 放 置 在 其 他 位 置。
+
+[TIPS_TRY_TO_MATCH_SHOWN_RUNES_DURING]
+在 奖 励 阶 段 尽 量 匹 配 显 示 的 符 文， 以 增 加 更 多 关 卡 时 间。
+
+[TIPS_WATCH_THE_TIMER_IF_TIME_RUNS_OUT]
+注 意 计 时 器。 如 果 时 间 耗 尽， 你 就 必 须 重 玩 本 关。
+
+[TIPS_WELCOME_TO_YOUR_VILLAGE_THE_VILLAGE]
+欢 迎 来 到 你 的 村 庄！
+
+在 村 庄 中， 你 可 以 解 锁 新 建 筑、 购 买 装 饰 物 并 解 锁 特 殊 物 品。
+由 于 你 尚 未 建 成 任 何 奇 迹， 目 前 还 没 有 已 解 锁 的 物 品。
+
+前 往 市 政 厅 领 取 你 的 第 一 份 合 同 吧！
+
+[TIPS_WELL_DONE_YOU_HAVE_CONSTRUCTED_THE]
+干 得 好！
+
+你 已 建 成 钻 石 矿 井， 并 解 锁 了 一 款 新 的 小 游 戏！
+
+无 论 何 时 身 处 村 庄， 你 都 可 以 进 入 矿 井 游 玩 该 小 游 戏 的 关 卡。
+
+完 成 全 部 关 卡 即 可 解 锁 一 项 特 殊 成 就。
+现 在 就 游 玩 第 一 关 吧。
+
+[TIPS_WHEN_YOU_COMPLETE_WONDERS_YOU_GET]
+每 当 你 建 成 奇 迹， 都 会 根 据 星 级 获 得 金 币 奖 励。 完 成 钻 石 矿 井 中 的 关 卡 也 能 赚 取 额 外 金 币。
+使 用 金 币 为 你 的 村 庄 购 买 装 饰 物 吧。 请 打 开 “装 饰” 标 签 页。
+
+[TIPS_YOU_CAN_PLACE_THESE_IN_YOUR_VILLAGE]
+你 可 以 像 放 置 装 饰 物 和 已 建 建 筑 一 样， 将 这 些 建 筑 放 置 在 你 的 村 庄 中。
+
+在 游 戏 过 程 中 解 锁 成 就 即 可 获 得 更 多 此 类 建 筑。
+
+[TIPS_YOU_NOW_HAVE_THE_ABILITY_TO_CONSTRUCT]
+你 现 在 可 以 在 村 庄 中 建 造 不 同 的 建 筑 了。
+
+点 击 下 方 的 着 陆 坪 以 选 择 它。
+
+[TIPS_YOU_NOW_HAVE_THE_ABILITY_TO_CONSTRUCT_1]
+你 现 在 可 以 在 村 庄 中 建 造 不 同 的 建 筑 了。
+
+轻 触 下 方 的 着 陆 坪 以 选 择 它。
+
+[TOWN_55]
+55
+
+[TOWN_PAUSE]
+暂 停
+
+[TOWN_PLAY]
+开 始
+
+[TOWN_REMOVE]
+移 除
+
+[TrophyStructure_Big7]
+大 7
+
+[TrophyStructure_Collider]
+恒 星 对 撞 机
+
+[TrophyStructure_Constellation]
+星 座 纪 念 碑
+
+[TrophyStructure_CornerStone]
+悬 浮 基 石
+
+[TrophyStructure_Dial]
+日 晷
+
+[TrophyStructure_DiamondTree]
+钻 石 树
+
+[TrophyStructure_Hammer]
+黄 金 锤
+
+[TrophyStructure_MarbleStone]
+符 文 纪 念 碑
+
+[TrophyStructure_MoneyTree]
+摇 钱 树
+
+[TrophyStructure_PowerMan]
+力 量 巨 人
+
+[TrophyStructure_Pyramid]
+能 量 金 字 塔
+
+[TrophyStructure_WormHole]
+虫 洞 螺 旋
+
+[UTILS_]
+,
+
+[WELCOMESCREEN_A_COMMISSION_OF_U_F_O_VISITORS_TOURED]
+一 个 UFO 访 客 考 察 团 参 观 了 第 7 工 人 公 会 建 造 的 建 筑。 当 访 客 们 的 飞 船 发 生 引 擎 故 障 时， 双 方 实 现 了 首 次 接 触。 人 们 得 知 外 星 飞 船 以 黄 金 和 珍 贵 宝 石 为 动 力， 于 是 双 方 达 成 协 议： 公 会 提 供 这 些 资 源， 换 取 外 星 人 的 科 技 以 及 建 筑 施 工 技 术 与 美 学 方 面 的 专 业 知 识。
+
+外 星 人 提 交 了 一 系 列 巨 型 建 筑 的 蓝 图， 旨 在 为 地 球 充 能 增 效。 第 7 工 人 公 会 抱 怨 工 期 安 排 会 占 用 太 多 陪 伴 家 人 和 朋 友 的 时 间。 于 是 双 方 商 定， 划 定 一 处 村 庄 高 地 供 工 匠 家 属 居 住， 并 由 外 星 人 将 其 从 一 个 奇 迹 搬 迁 到 下 一 个 奇 迹。 装 扮 工 作 随 即 展 开， 人 类 与 外 星 人 都 对 这 一 安 排 十 分 满 意。
+
+[WELCOMESCREEN_OK]
+确 定
+
+[WELCOMESCREEN_WELCOME]
+欢 迎！
+
+[WONDERCOMPLETE_BUILD_THE_WONDER]
+建 造 奇 迹
+
+[WONDERCOMPLETE_DONE_IN_7_LEVELS]
+7 关 内 完 成
+
+[WONDERCOMPLETE_GOOD]
+不 错！
+
+[WONDERCOMPLETE_MATCH_ALL_COLORED_CELLS]
+消 除 所 有 彩 色 格 子
+
+[WONDERCOMPLETE_NO_TIME_OUTS]
+全 程 未 超 时
+
+[WONDERCOMPLETE_OUT_OF_THIS_WORLD]
+超 凡 绝 伦！
+
+[WONDERCOMPLETE_RANK_IMPROVED]
+等 级 提 升！
+
+[WONDERCOMPLETE_SUMMARY]
+总 结
+
+[WONDERCOMPLETE_WELL_DONE]
+干 得 好！
+
+[WONDERCOMPLETE_WONDERFUL]
+太 棒 了！
+
+[WONDERCOMPLETE_YOU_GET]
+你 获 得 了：
+
+[Wonder_Baalbek]
+巴 勒 贝 克
+
+[Wonder_Baalbek_Location]
+黎 巴 嫩
+
+[Wonder_Bayon]
+巴 戎 寺
+
+[Wonder_Bayon_Location]
+柬 埔 寨
+
+[Wonder_Dwaraka]
+古 德 瓦 拉 卡
+
+[Wonder_Dwaraka_Location]
+印 度
+
+[Wonder_Giza]
+吉 萨 金 字 塔
+
+[Wonder_Giza_Location]
+埃 及
+
+[Wonder_GobekliTepe]
+哥 贝 克 力 石 阵
+
+[Wonder_GobekliTepe_Location]
+土 耳 其
+
+[Wonder_Lalibela]
+拉 利 贝 拉 岩 石 教 堂
+
+[Wonder_Lalibela_Location]
+埃 塞 俄 比 亚
+
+[Wonder_Nineveh]
+尼 尼 微
+
+[Wonder_Nineveh_Location]
+伊 拉 克
+
+[Wonder_Palenque]
+铭 文 神 庙
+
+[Wonder_Palenque_Location]
+墨 西 哥
+
+[Wonder_PumaPunku]
+普 玛 彭 古
+
+[Wonder_PumaPunku_Location]
+玻 利 维 亚
+
+[Wonder_Solomon]
+所 罗 门 圣 殿
+
+[Wonder_Solomon_Location]
+耶 路 撒 冷
+
+[Wonder_Yonaguni]
+与 那 国 岛 海 底 遗 迹
+
+[Wonder_Yonaguni_Location]
+日 本
+
